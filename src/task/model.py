@@ -1,3 +1,4 @@
+
 from sqlalchemy import Column, Integer, Boolean, String
 from src.utils.db import  Base
 
